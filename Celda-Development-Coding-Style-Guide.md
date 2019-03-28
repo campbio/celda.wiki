@@ -1,16 +1,15 @@
->**"Following a particular programming style will help programmers read and understand source code conforming to the style, and help to avoid introducing errors."** - [Programming style, Wikipedia](https://en.wikipedia.org/wiki/Programming_style)
 ## Coding Style Guide
-### Use common sense and be consistent!
+Following a particular programming style will help programmers read and understand source code conforming to the style, and help to avoid introducing errors ([Programming style, Wikipedia](https://en.wikipedia.org/wiki/Programming_style)).
 ### R
-Below is a list of guidelines on what is considered a good practice when writing R codes in celda pacakge. Most of them are adapted from [Bioconductor - coding style](https://bioconductor.org/developers/how-to/coding-style/) or [Google's R Style Guide](https://google.github.io/styleguide/Rguide.xml). These guidelines are preferences and strongly encouraged!
+ Below is a list of guidelines on what is considered a good practice when writing R codes in celda pacakge. Most of them are adapted from [Bioconductor - coding style](https://bioconductor.org/developers/how-to/coding-style/) or [Google's R Style Guide](https://google.github.io/styleguide/Rguide.xml). These guidelines are preferences and strongly encouraged!
 
 * Indentation
-  - Use 2 or 4 spaces (to be decided) for indenting. No tabs.
-  - No lines longer than 80 characters.
+  - Use 4 spaces for indenting. No tabs.
+  - No lines longer than 80 characters. This includes function documentations, examples, and vignette code chunks.
 * Assignment
   - Use `<-` not `=` for assignment.
 * Variable names
-  - One of `camelCase`, `snake_case`, or `dot.case`. To be decided.
+  - Use `camelCase`.
 * Function names
   - Use `camelCase`.
   - Do not use "." (in the S3 class system, some(x) where x is class A will dispatch to some.A).
