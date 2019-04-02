@@ -114,7 +114,7 @@ Following a particular programming style will help programmers read and understa
     ```
     f1 <- function(a, b) {
         # indent comment at the same level as surrounding code!
-        return (a + b)
+        return(a + b)
     }
     ```
 * Namespaces
