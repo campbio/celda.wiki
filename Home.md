@@ -1,1 +1,3 @@
 Welcome to the celda wiki!
+
+Contributors, please read **[Celda Development Coding Style Guide](https://github.com/campbio/celda/wiki/Celda-Development-Coding-Style-Guide)**, **[Celda Development Robust and Efficient Code](https://github.com/campbio/celda/wiki/Celda-Development-Robust-and-Efficient-Code)**, and **[Celda Development Rstudio configuration](https://github.com/campbio/celda/wiki/Celda-Development-Rstudio-configuration)** before adding your code to **celda**.
