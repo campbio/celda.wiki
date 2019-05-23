@@ -1,5 +1,11 @@
 ## Rstudio Configuration
-Below is a list of Rstudio (Version 1.1.463) settings and tricks that help with writing R codes consistent with the celda coding style guide. Open Rstudio, under `tools` -> `Global Options` -> `Code`:
+Below is a list of Rstudio (Version 1.1.463) settings and tricks that help with writing R codes consistent with the celda coding style guide.
+Under `tools` -> `Global Options` -> `General`:
+* Basic
+  - [ ] **IMPORTANT!** Restore .RData into workspace at startup (Unchecked)
+  - Save workspace to .RData on exit: `Never`
+
+Under `tools` -> `Global Options` -> `Code`:
 * Editing
   - [x] Insert spaces for tab (Checked)
     - Tab width 4
