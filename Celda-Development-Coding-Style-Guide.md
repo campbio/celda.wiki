@@ -12,7 +12,7 @@ Following a particular programming style will help programmers read and understa
   - Use `camelCase`.
 * Function names
   - Use `camelCase`.
-  - Do not use "." (in the S3 class system, some(x) where x is class A will dispatch to some.A).
+  - Do not use "." (in the S3 class system, `some(x)` where `x` is class A will dispatch to `some.A`).
   - Prefix non-exported functions with a ".".
 * Class names
   - Use `camelCase`.
