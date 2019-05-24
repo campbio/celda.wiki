@@ -2,7 +2,7 @@
 Below is a list of Rstudio (Version 1.1.463) settings and tricks that help with writing R codes consistent with the celda coding style guide.
 Under `tools` -> `Global Options` -> `General`:
 * Basic
-  - [ ] **IMPORTANT!** Restore .RData into workspace at startup (Unchecked)
+  - [ ] Restore .RData into workspace at startup (Unchecked)**[IMPORTANT!]**
   - Save workspace to .RData on exit: `Never`
 
 Under `tools` -> `Global Options` -> `Code`:
